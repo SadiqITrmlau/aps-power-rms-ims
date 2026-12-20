@@ -1,0 +1,7 @@
+0,1,2,3,4,5,6,7,8,9,10
+issueId,Title,Org,Location,Created By,Fixed By,Level,Status,Fixed At,Created At,Comments
+demo01,MAINS OVER VOLTAGE ,_.demo.jreda.apspower,RO-C485-4001,Sample Polytechnic Ranchi,,Level 0,closed,0,02/02/2026 12:50 PM,
+demo02,MAINS OVER VOLTAGE ,_.demo.jreda.apspower,RO-C485-4001,Sample Polytechnic Ranchi,,Level 1,closed,0,02/02/2026 01:05 PM,
+demo03,OVER TEMPRATURE,_.demo.jreda.apspower,RO-C485-4002,Sample Block Office,,Level 1,closed,0,01/06/2026 12:17 PM,
+demo04,MAINS RELAY FAILURE,_.demo.jreda.apspower,RO-C485-4003,Sample Govt Building,,Level 3,open,0,06/05/2026 01:42 PM,
+demo05,INTERNAL COMMS FAILURE,_.demo.jreda.apspower,RO-C485-4004,Sample Govt Building,,Level 3,open,0,15/05/2026 01:13 PM,
